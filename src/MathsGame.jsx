@@ -95,7 +95,7 @@ export default function MathsGame() {
   return (
     <div className="game-container fade-in">
       <h2 className="level">Level: {level}</h2>
-      <h1 className="title">🎯 Make This Number</h1>
+      <h1 className="title">🎯Make This Number</h1>
       <div className="target-box pop">{target}</div>
 
       {selected.length > 0 && (
